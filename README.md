@@ -22,6 +22,8 @@ I've been interviewed on several podcasts, including [The Application Security P
 
 [See the full list of my podcast appearances](Sam-Stepanyan-Podcast-Appearances.md).
 
+In 2017, [CSO's Steve Ragan](https://www.csoonline.com/article/561007/scammers-phishing-for-financial-credentials-on-twitter.html) credited one of my tweets with alerting him to a phishing campaign targeting UK bank customers who asked for help on Twitter.
+
 In 2023, I received OWASP's [WASPY Award for Chapter Person of the Year](https://owasp.org/awards/waspy-awards) for my work co-leading OWASP London. In 2026, the OWASP Foundation awarded me [Distinguished Lifetime Membership](https://owasp.org/awards/distinguished-lifetime-members).
 
 You can find me on [LinkedIn](https://www.linkedin.com/in/samstepanyan/), [Bluesky](https://bsky.app/profile/securestep9.bsky.social), [X](https://twitter.com/securestep9) and [Medium](https://securestep9.medium.com).
