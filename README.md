@@ -1,10 +1,10 @@
-Hi, I'm Sam Stepanyan ([@securestep9](https://github.com/securestep9)), an independent application security consultant and security architect based in London, UK.
+Hi, I'm Sam Stepanyan (aka [@securestep9](https://github.com/securestep9)), an independent application security consultant and security architect based in London, UK.
 
-I started out as a software engineer in the 1990s and moved into cyber security in 2005. Or ‘information security’, as we called it back then. Here in the UK, the word ‘cyber’ was rather frowned upon unless you were talking about the Cybermen from *Doctor Who*.
+I started out as a software engineer in the 1990s and moved into cyber security in 2005. Or ‘information security’, as we called it back then. Here in the UK, the word ‘cyber’ was rather frowned upon in 2005 unless you were talking about the emotionless Cybermen from *Doctor Who*.
 
 Since then, I've helped financial services teams build security into the way they design, develop and test software.
 
-I attended my first [OWASP London](https://owasp.org/chapters/london) meetup in 2008. Since 2015, I've co-led the chapter and helped organise hundreds of events for London's cyber security community, with a combined attendance of over 8,000.
+I attended my first [OWASP London](https://owasp.org/chapters/london) meetup back in 2008. I became an OWASP member in 2019 and since 2015, I've co-led the OWASP London chapter and together with the OWASP London Chapter team, I helped organise hundreds of events for London's cyber security community, with a combined attendance of over 8,000.
 
 In 2018, I helped organise and run OWASP Global AppSec Europe in London.
 
