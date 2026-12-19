@@ -16,6 +16,8 @@ I also co-lead [OWASP Certified Secure Software Developer (OCSD)](https://github
 
 I mentor new open-source contributors through Google Summer of Code (GSoC) and speak at universities and conferences. I've demonstrated OWASP Nettacker at [Black Hat Europe Arsenal 2019](https://blackhat.com/archive/europe/2019/arsenal/schedule/), [OWASP Global AppSec Dublin 2023](https://www.youtube.com/watch?v=quZ-RWcIyr0), [BSides Kraków 2025](https://bsideskrakow.pl/2025.html) and [NDC Security 2026 in Oslo](https://www.youtube.com/watch?v=pGkagJWAMKw).
 
+In 2025, I presented [DevSecOps the OWASP Way](https://www.bcs.org/events-calendar/2025/january/hybrid-event-devsecops-the-owasp-way) at the British Computer Society (BCS). The following year, I gave a keynote on [OWASP's AI security resources](https://speakerdeck.com/samstepanyanowasp/cse-connect-conference-owasp-ai-resources) at CSE Connect 2026, a conference for cyber security educators hosted by Abertay University in Dundee.
+
 I've been interviewed on several podcasts, including [The Application Security Podcast](https://appsecpodcast.com/sam-stepanyan-owasp-nettacker-project/), [Cybersecurity Sessions](https://netacea.com/podcasts/owasp-sam-stepanyan/) and [The Craft of Open Source](https://www.flagsmith.com/podcast/sam-stepanyan-owasp-london-chapter-leader-and-owasp-global-board-member). We've talked about OWASP Nettacker, how I got involved with OWASP and why security education should start in school.
 
 [See the full list of my podcast appearances](Sam-Stepanyan-Podcast-Appearances.md).
